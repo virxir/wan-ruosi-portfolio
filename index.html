@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>万若思 | Personal Signal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scanline"></div>
+
+  <main class="shell">
+    <nav class="topbar" aria-label="主导航">
+      <a class="brand" href="#home">WRX</a>
+      <div class="nav-links">
+        <a href="#profile">Profile</a>
+        <a href="#research">Research</a>
+        <a href="#interests">Interests</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal archive / psychoanalysis / instrument science</p>
+        <h1>万若思</h1>
+        <p class="lead">
+          在精神分析与仪器科学之间寻找精密、幽微又带电的连接。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#profile">进入档案</a>
+          <a class="button ghost" href="#research">查看研究</a>
+        </div>
+      </div>
+
+      <aside class="portrait-card" aria-label="头像">
+        <div class="portrait-frame">
+          <img
+            src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=900&q=85"
+            alt="一只小猫的暗色调头像"
+          >
+        </div>
+        <div class="status-strip">
+          <span>CAT VISUAL SUBSTITUTE</span>
+          <strong>ONLINE</strong>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section profile-grid" id="profile">
+      <div class="section-title">
+        <span>01</span>
+        <h2>个人简介</h2>
+      </div>
+      <div class="panel">
+        <p>
+          你好，我是万若思。我的兴趣横跨鸡尾酒与羽毛球：一个关于风味、层次与控制，
+          一个关于速度、判断与身体的即时反应。
+        </p>
+      </div>
+      <div class="panel metrics">
+        <div>
+          <span>Focus</span>
+          <strong>精神分析</strong>
+        </div>
+        <div>
+          <span>Focus</span>
+          <strong>仪器科学</strong>
+        </div>
+        <div>
+          <span>Mode</span>
+          <strong>Dark Lab</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section research" id="research">
+      <div class="section-title">
+        <span>02</span>
+        <h2>研究领域</h2>
+      </div>
+      <div class="research-list">
+        <article class="research-item">
+          <p class="tag">Psychoanalysis</p>
+          <h3>精神分析</h3>
+          <p>关注欲望、语言、无意识与主体经验，探索内在结构如何影响外部行动。</p>
+        </article>
+        <article class="research-item">
+          <p class="tag">Instrument Science</p>
+          <h3>仪器科学</h3>
+          <p>关注测量、信号、精度与系统设计，让看不见的变化变得可观测、可理解。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section interests" id="interests">
+      <div class="section-title">
+        <span>03</span>
+        <h2>兴趣坐标</h2>
+      </div>
+      <div class="interest-orbit">
+        <article>
+          <span class="orbital-mark"></span>
+          <h3>鸡尾酒</h3>
+          <p>调配、平衡、香气与余味，像一套可饮用的微型实验。</p>
+        </article>
+        <article>
+          <span class="orbital-mark"></span>
+          <h3>羽毛球</h3>
+          <p>步伐、落点、爆发与预判，是速度中的清醒推理。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-top" type="button" aria-label="回到顶部">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
